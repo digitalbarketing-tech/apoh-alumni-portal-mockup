@@ -29,6 +29,12 @@ body { margin: 0; background: var(--bg-page); color: var(--fg-1); font-family: v
 .ap-btn--ghost:hover { background: var(--apoh-blue-tint); }
 .ap-btn--quiet { background: var(--apoh-blue-tint); color: var(--apoh-blue); }
 .ap-btn--quiet:hover { background: #dbe7f5; }
+/* Button order: one filled blue per section (the main action), outline for alternatives, quiet small pills for repeated utilities */
+.ap-btn--sm { min-height: 38px; padding: 6px 16px; font-size: 15px; }
+.ap-btn:focus-visible, .ap-link:focus-visible, .ap-card--link:focus-visible { outline: 3px solid #F2A900; outline-offset: 3px; }
+.ap-go { color: var(--apoh-blue); font-weight: 700; margin-top: auto; }
+.ap-go::after { content: " \2192"; }
+.ap-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .ap-link { color: var(--apoh-blue); font-weight: 700; text-decoration: none; }
 .ap-link:hover { text-decoration: underline; }
 
@@ -73,7 +79,7 @@ body { margin: 0; background: var(--bg-page); color: var(--fg-1); font-family: v
 .ap-footer-note { background: #17202F; color: #C9D0DC; font-size: 14px; }
 
 @media (max-width: 1000px) { .ap-grid4 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } .ap-grid3 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
-@media (max-width: 680px) { .ap-grid4, .ap-grid3, .ap-grid2 { grid-template-columns: minmax(0, 1fr) !important; } .ap-h1 { font-size: 34px; } .ap-h2 { font-size: 26px; } }
+@media (max-width: 680px) { .ap-grid4, .ap-grid3, .ap-grid2 { grid-template-columns: minmax(0, 1fr) !important; } .ap-h1 { font-size: 34px; } .ap-h2 { font-size: 26px; } .ap-header .ap-wrap { gap: 8px 16px; min-height: 0; padding-top: 12px; padding-bottom: 4px; } .ap-nav { order: 3; flex: 1 1 100%; flex-wrap: nowrap; overflow-x: auto; margin: 0 -10px; } .ap-nav a { white-space: nowrap; padding: 10px 10px; } .ap-head-actions { margin-left: auto; } }
 
 /* Placeholder image */
 .ap-ph { background: repeating-linear-gradient(135deg, #EDF1F6 0 12px, #E4EAF2 12px 24px); color: var(--apoh-gray); display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; text-align: center; }
