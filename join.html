@@ -12,16 +12,21 @@
 :root{color-scheme:light}
 html,body{background:#F5F5F4}
 body{overflow-x:clip}
-.proto{background:#1F2A3D;color:#E3E8F0;font-size:13px;line-height:1.4}
-.proto .ap-wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;align-items:center;padding-block:8px}
-.proto nav{display:flex;flex-wrap:wrap;gap:4px 14px}
-.proto a{color:#fff;text-decoration:none;opacity:.8}
+.proto{background:#1F2A3D;color:#E3E8F0;font-size:13px;line-height:1.4;position:relative;z-index:50}
+.proto .ap-wrap{display:flex;flex-wrap:nowrap;gap:12px;justify-content:space-between;align-items:center;padding-block:6px}
+.proto-note{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.proto-pages{position:relative;flex:none}
+.proto-pages summary{cursor:pointer;list-style:none;padding:4px 12px;border:1px solid rgba(255,255,255,.45);border-radius:999px;color:#fff;font-weight:700}
+.proto-pages summary::-webkit-details-marker{display:none}
+.proto-pages nav{position:absolute;right:0;top:calc(100% + 8px);background:#1F2A3D;padding:14px 18px;border-radius:12px;display:grid;grid-template-columns:repeat(3,max-content);gap:8px 22px;box-shadow:0 8px 32px rgba(0,0,0,.25)}
+.proto a{color:#fff;text-decoration:none;opacity:.85}
 .proto a:hover,.proto a[aria-current]{opacity:1;text-decoration:underline}
+@media(max-width:600px){.proto-note .proto-long{display:none}.proto-pages nav{grid-template-columns:repeat(2,max-content)}}
 @media(max-width:760px){.ap-nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap}.ap-header .ap-wrap{justify-content:space-between}}
 </style>
 </head>
 <body style="margin:0">
-<div class="proto"><div class="ap-wrap"><span><strong>Alumni portal redesign</strong> · mockup, bracketed text is placeholder</span><nav aria-label="Mockup pages"><a href="index.html">Home</a> <a href="sign-in.html">Sign in</a> <a href="start-here.html">Start here</a> <a href="live-calls.html">Live calls</a> <a href="library.html">Library</a> <a href="need-support.html">Need support</a> <a href="share.html">Share</a> <a href="legacy.html">Legacy</a> <a href="recipe.html">Recipe</a> <a href="handout.html">Handout</a> <a href="talk.html">Talk</a> <a href="topic.html">Topic</a> <a href="reflection.html">Reflection</a> <a href="join.html" aria-current="page">Join</a> <a href="account.html">Account</a> <a href="community.html">Community</a> <a href="stories.html">Stories</a> <a href="family.html">Families</a> <a href="award.html">Award</a> <a href="survey.html">Survey</a> <a href="news.html">News</a></nav></div></div>
+<div class="proto"><div class="ap-wrap"><span class="proto-note"><strong>Alumni portal mockup</strong><span class="proto-long"> · for review, text in [brackets] is placeholder</span></span><details class="proto-pages"><summary>All pages (21)</summary><nav aria-label="Mockup pages"><a href="index.html">Home</a> <a href="sign-in.html">Sign in</a> <a href="start-here.html">Start here</a> <a href="live-calls.html">Live calls</a> <a href="library.html">Library</a> <a href="need-support.html">Need support</a> <a href="share.html">Share</a> <a href="legacy.html">Legacy</a> <a href="recipe.html">Recipe</a> <a href="handout.html">Handout</a> <a href="talk.html">Talk</a> <a href="topic.html">Topic</a> <a href="reflection.html">Reflection</a> <a href="join.html" aria-current="page">Join</a> <a href="account.html">Account</a> <a href="community.html">Community</a> <a href="stories.html">Stories</a> <a href="family.html">Families</a> <a href="award.html">Award</a> <a href="survey.html">Survey</a> <a href="news.html">News</a></nav></details></div></div>
 <div style="width: 100%; min-height: 100vh; background: #F5F5F4;">
 
 <div class="ap-topbar">
