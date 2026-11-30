@@ -55,43 +55,80 @@ body{overflow-x:clip}
 </header>
 <section style="padding: 40px 0 48px;">
 <div class="ap-wrap" style="display: flex; flex-direction: column; gap: 20px;">
-<nav aria-label="Breadcrumb" style="font-size: 14px; color: #6E7079; display: flex; gap: 8px; flex-wrap: wrap;"><a class="ap-link" href="library.html">Library</a> <span aria-hidden="true">/</span> <a class="ap-link" href="library.html">Talks from our clinicians</a> <span aria-hidden="true">/</span> <span>Understanding the Mother Wound</span></nav>
-<div class="ap-ph ap-ph--photo" data-img="video" style="position: relative; overflow: hidden; aspect-ratio: 16 / 9; max-height: 620px; border-radius: 20px; flex-direction: column; gap: 14px; background: #1F2A3D; color: #E3E8F0;"><img fetchpriority="high" decoding="async" src="img/p/grouproom.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.6;">
-<button aria-label="Play the recording" style="width: 84px; height: 84px; border-radius: 999px; border: 0; background: #246AB4; display: flex; align-items: center; justify-content: center; cursor: pointer;"><svg width="32" height="32" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></button>
-<span style="font-size: 15px;">Vimeo recording · captions on</span>
+<nav aria-label="Breadcrumb" style="font-size: 14px; color: #6E7079; display: flex; gap: 8px; flex-wrap: wrap;"><a class="ap-link" href="library.html">Library</a> <span aria-hidden="true">/</span> <a class="ap-link" id="talk-crumb-parent" href="library.html">Talks from our clinicians</a> <span aria-hidden="true">/</span> <span id="talk-crumb">Understanding the Mother Wound</span></nav>
+<div style="position: relative; aspect-ratio: 16 / 9; max-height: 620px; border-radius: 20px; overflow: hidden; background: #1F2A3D; box-shadow: var(--shadow-md);">
+<iframe id="talk-player" src="https://player.vimeo.com/video/1085797833?dnt=1&amp;title=0&amp;byline=0&amp;portrait=0" title="Understanding the Mother Wound with France" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
 </div>
 </div>
 </section>
 <section class="ap-section--white" style="padding: 48px 0;">
 <div class="ap-wrap" style="display: flex; flex-wrap: wrap; gap: 40px;">
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 14px;">
-<div style="display: flex; gap: 8px; flex-wrap: wrap;"><span class="ap-chip ap-chip--blue">Alumni group recording</span><span class="ap-chip ap-chip--gray">Relationships</span></div>
-<h1 class="ap-h2">Understanding the <span class="ap-accent">Mother Wound</span></h1>
-<p class="ap-small">With France · recorded May 1, 2025</p>
-<p class="ap-p">France looks at how our earliest relationships can shape the way we see ourselves, and gentle ways to begin healing from that. [Summary for France to check.]</p>
+<div style="display: flex; gap: 8px; flex-wrap: wrap;"><span class="ap-chip ap-chip--blue" id="talk-kind">Alumni group recording</span><span class="ap-chip ap-chip--gray" id="talk-topic">Relationships</span></div>
+<h1 class="ap-h2" id="talk-title">Understanding the <span class="ap-accent">Mother Wound</span></h1>
+<p class="ap-small" id="talk-meta">With France · recorded May 1, 2025</p>
+<p class="ap-p" id="talk-summary">France looks at how our earliest relationships can shape the way we see ourselves, and gentle ways to begin healing from that. [Summary for France to check.]</p>
 <p class="ap-small">This recording is shared for alumni education. It isn't a substitute for your own care. If something here stirs up a lot, your provider or our team would be glad to talk.</p>
 </div>
 <aside class="ap-card" style="flex: 1 1 300px; background: #FAFAF9; display: flex; flex-direction: column; gap: 12px;">
-<h2 class="ap-h4">About France</h2>
-<p class="ap-p" style="font-size: 15px;">France hosts one of the monthly alumni groups. [Short clinician bio and credentials.]</p>
-<a class="ap-btn ap-btn--blue" href="live-calls.html" style="align-self: flex-start;">Join France's next live call</a>
+<h2 class="ap-h4" id="talk-about-h">About France</h2>
+<p class="ap-p" style="font-size: 15px;" id="talk-about">France hosts one of the monthly alumni groups. [Short clinician bio and credentials.]</p>
+<a class="ap-btn ap-btn--blue" id="talk-cta" href="live-calls.html" style="align-self: flex-start;">Join France's next live call</a>
 </aside>
 </div>
 </section>
 <section style="padding: 56px 0;">
 <div class="ap-wrap" style="display: flex; flex-direction: column; gap: 20px;">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap;"><h2 class="ap-h3">More talks with <span class="ap-accent">France</span></h2><a class="ap-link" href="library.html">All 13 talks</a></div>
-<div class="ap-grid3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;">
-<a class="ap-card ap-card--link" href="#" style="padding: 0; overflow: hidden;"><img loading="lazy" decoding="async" src="img/p/lounge.jpg" alt="A quiet lounge with a fireplace at The Center" style="display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"><div style="padding: 16px; display: flex; flex-direction: column; gap: 4px;"><span class="ap-small">April 2025</span><h3 class="ap-h4" style="font-size: 16px;">Shame and Eating Disorders</h3></div></a>
-<a class="ap-card ap-card--link" href="#" style="padding: 0; overflow: hidden;"><img loading="lazy" decoding="async" src="img/p/binder.jpg" alt="Hands turning the pages of a workbook" style="display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"><div style="padding: 16px; display: flex; flex-direction: column; gap: 4px;"><span class="ap-small">March 2024</span><h3 class="ap-h4" style="font-size: 16px;">Eating Disorders</h3></div></a>
-<a class="ap-card ap-card--link" href="#" style="padding: 0; overflow: hidden;"><img loading="lazy" decoding="async" src="img/p/trees.jpg" alt="Trees in a waterfront park" style="display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"><div style="padding: 16px; display: flex; flex-direction: column; gap: 4px;"><span class="ap-small">February 2024</span><h3 class="ap-h4" style="font-size: 16px;">6 Powerful Tips to Help You Overcome a Depressed Mood</h3></div></a>
-<a class="ap-card ap-card--link" href="#" style="padding: 0; overflow: hidden;"><img loading="lazy" decoding="async" src="img/p/path.jpg" alt="A path along the water" style="display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"><div style="padding: 16px; display: flex; flex-direction: column; gap: 4px;"><span class="ap-small">January 2024</span><h3 class="ap-h4" style="font-size: 16px;">People Pleasing</h3></div></a>
-<a class="ap-card ap-card--link" href="#" style="padding: 0; overflow: hidden;"><img loading="lazy" decoding="async" src="img/p/water.jpg" alt="Calm water on Puget Sound" style="display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"><div style="padding: 16px; display: flex; flex-direction: column; gap: 4px;"><span class="ap-small">December 2023</span><h3 class="ap-h4" style="font-size: 16px;">The Greatest Gift of All</h3></div></a>
-<a class="ap-card ap-card--link" href="#" style="padding: 0; overflow: hidden;"><img loading="lazy" decoding="async" src="img/p/lighthouse.jpg" alt="Edmonds waterfront on a clear day" style="display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"><div style="padding: 16px; display: flex; flex-direction: column; gap: 4px;"><span class="ap-small">September 2023</span><h3 class="ap-h4" style="font-size: 16px;">10 Traits of Mentally Healthy People</h3></div></a>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap;"><h2 class="ap-h3" id="more-h">More talks with <span class="ap-accent">France</span></h2><a class="ap-link" id="more-count" href="library.html">All 13 talks</a></div>
+<div class="ap-grid3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;" id="more-grid">
+<a class="ap-card ap-card--link" href="talk.html?v=1083622417" style="padding: 0; overflow: hidden;"><img fetchpriority="high" decoding="async" src="img/p/lounge.jpg" alt="A quiet lounge with a fireplace at The Center" style="display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"><div style="padding: 16px; display: flex; flex-direction: column; gap: 4px;"><span class="ap-small">April 2025</span><h3 class="ap-h4" style="font-size: 16px;">Shame and Eating Disorders</h3></div></a>
+<a class="ap-card ap-card--link" href="talk.html?v=929568483" style="padding: 0; overflow: hidden;"><img loading="lazy" decoding="async" src="img/p/binder.jpg" alt="Hands turning the pages of a workbook" style="display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"><div style="padding: 16px; display: flex; flex-direction: column; gap: 4px;"><span class="ap-small">March 2024</span><h3 class="ap-h4" style="font-size: 16px;">Eating Disorders</h3></div></a>
+<a class="ap-card ap-card--link" href="talk.html?v=929580396" style="padding: 0; overflow: hidden;"><img loading="lazy" decoding="async" src="img/p/trees.jpg" alt="Trees in a waterfront park" style="display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"><div style="padding: 16px; display: flex; flex-direction: column; gap: 4px;"><span class="ap-small">February 2024</span><h3 class="ap-h4" style="font-size: 16px;">6 Powerful Tips to Help You Overcome a Depressed Mood</h3></div></a>
+<a class="ap-card ap-card--link" href="talk.html?v=904505793" style="padding: 0; overflow: hidden;"><img loading="lazy" decoding="async" src="img/p/path.jpg" alt="A path along the water" style="display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"><div style="padding: 16px; display: flex; flex-direction: column; gap: 4px;"><span class="ap-small">January 2024</span><h3 class="ap-h4" style="font-size: 16px;">People Pleasing</h3></div></a>
+<a class="ap-card ap-card--link" href="talk.html?v=903871029" style="padding: 0; overflow: hidden;"><img loading="lazy" decoding="async" src="img/p/water.jpg" alt="Calm water on Puget Sound" style="display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"><div style="padding: 16px; display: flex; flex-direction: column; gap: 4px;"><span class="ap-small">December 2023</span><h3 class="ap-h4" style="font-size: 16px;">The Greatest Gift of All</h3></div></a>
+<a class="ap-card ap-card--link" href="talk.html?v=883325441" style="padding: 0; overflow: hidden;"><img loading="lazy" decoding="async" src="img/p/lighthouse.jpg" alt="Edmonds waterfront on a clear day" style="display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"><div style="padding: 16px; display: flex; flex-direction: column; gap: 4px;"><span class="ap-small">November 2023</span><h3 class="ap-h4" style="font-size: 16px;">Intuitive Eating</h3></div></a>
 </div>
 </div>
 </section>
 
+<script>
+(function(){
+var T=[["1085797833", "Understanding the Mother Wound", "France", "May 2025", "Relationships"], ["1083622417", "Shame and Eating Disorders", "France", "April 2025", "Eating disorders"], ["929568483", "Eating Disorders", "France", "March 2024", "Eating disorders"], ["929580396", "6 Powerful Tips to Help You Overcome a Depressed Mood", "France", "February 2024", "Depression"], ["904505793", "People Pleasing", "France", "January 2024", "Relationships"], ["903871029", "The Greatest Gift of All", "France", "December 2023", "Spiritual care"], ["883325441", "Intuitive Eating", "France", "November 2023", "Nutrition"], ["879638962", "Eating Disorders and the Holidays", "France", "October 2023", "Eating disorders"], ["868736863", "10 Traits of Mentally Healthy People", "France", "September 2023", "Wellbeing"], ["866550742", "Eating Disorders", "France", "August 2023", "Eating disorders"], ["846681191", "ACT: Psychological Flexibility", "France", "July 2023", "Skills"], ["835502834", "Shame and the Biblical Narrative", "France", "June 2023", "Spiritual care"], ["830359619", "Grief and Loss", "France", "May 2023", "Grief"], ["1047621029", "Distress Tolerance", "Mike", "January 2025", "DBT skills"], ["929601466", "WHAT Skills: Describing and Practicing", "Mike", "February 2024", "DBT skills"], ["905362103", "Mindfulness: WHAT Skills, Observing", "Mike", "January 2024", "DBT skills"], ["903862122", "Mindfulness: 3 States of Mind", "Mike", "December 2023", "DBT skills"], ["892715732", "Interpersonal Effectiveness: GIVE and FAST", "Mike", "November 2023", "DBT skills"], ["868735104", "Interpersonal Effectiveness: DEAR MAN", "Mike", "September 2023", "DBT skills"], ["866551642", "ROSE Review and the DIME Game", "Mike", "August 2023", "DBT skills"], ["846682376", "Interpersonal Effectiveness", "Mike", "July 2023", "DBT skills"], ["835518970", "Reality Acceptance", "Mike", "June 2023", "DBT skills"], ["835520065", "Crisis Survival Skills: Effects and Limits", "Mike", "May 2023", "DBT skills"], ["830355777", "Crisis Survival Skills", "Mike", "May 2023", "DBT skills"], ["818913827", "Distress Tolerance", "Mike", "April 2023", "DBT skills"], ["907999057", "Mindfulness of Self", "Michelle", "January 2024", "Mindfulness"], ["892330374", "Recovery", "Michelle", "November 2023", "Mindfulness"], ["883050707", "Body Scans and Breathing", "Michelle", "October 2023", "Mindfulness"], ["873014270", "Acts of Love", "Michelle", "September 2023", "Mindfulness"], ["866829919", "Intro to Mindfulness", "Michelle", "August 2023", "Mindfulness"], ["846682276", "Finding Our Voice", "Michelle", "May 2023", "Mindfulness"], ["830352810", "Polyvagal Theory", "Michelle", "April 2023", "Mindfulness"], ["818923023", "Emotional Dysregulation", "Michelle", "March 2023", "Mindfulness"], ["866830545", "Male Friendship", "John", "August 2023", "Men's group"], ["846682231", "The Highly Sensitive Man", "John", "July 2023", "Men's group"], ["846682181", "Into Mature Manhood", "John", "July 2023", "Men's group"], ["830363304", "Victor or Victim", "John", "April 2023", "Men's group"], ["1049409241", "Betrayal", "Dr. Jantz", "July 2024", "Legacy collection"], ["1049110748", "Post-Traumatic Stress Disorder", "Dr. Jantz", "June 2024", "Legacy collection"], ["906875138", "The Purpose of Life", "Dr. Jantz", "January 2024", "Legacy collection"], ["904130881", "Toxic People", "Dr. Jantz", "December 2023", "Legacy collection"], ["880188825", "Ghosting", "Dr. Jantz", "October 2023", "Legacy collection"], ["846681574", "Trauma", "Dr. Jantz", "June 2023", "Legacy collection"], ["835516112", "Narcissistic Personality Disorder", "Dr. Jantz", "May 2023", "Legacy collection"], ["155201433", "The Secret to Happiness", "Dr. Jantz", "Hope Notes", "Legacy collection"], ["155202784", "Hope and Faith", "Dr. Jantz", "Hope Notes", "Legacy collection"], ["155268342", "Job Stress", "Dr. Jantz", "Hope Notes", "Legacy collection"]];
+var P=["img/p/lounge.jpg", "img/p/binder.jpg", "img/p/trees.jpg", "img/p/path.jpg", "img/p/water.jpg", "img/p/lighthouse.jpg"];
+var BIO={"France":"France hosts one of the monthly alumni groups. [Short clinician bio and credentials.]","Mike":"Mike hosts the monthly DBT skills group. [Short clinician bio and credentials.]","Michelle":"Michelle led the mindfulness groups. [Short clinician bio and credentials.]","John":"John led the men's group. [Short clinician bio and credentials.]","Dr. Jantz":"Dr. Gregory Jantz founded The Center. His talks are kept here so you can return to them."};
+var q=new URLSearchParams(location.search).get("v"); if(!q) return;
+var t=null; for(var i=0;i<T.length;i++){ if(T[i][0]===q){ t=T[i]; break; } } if(!t) return;
+var id=t[0], title=t[1], host=t[2], when=t[3], topic=t[4], legacy=host==="Dr. Jantz";
+function $(x){ return document.getElementById(x); }
+var words=title.split(" "), last=words.pop();
+var h=$("talk-title"); h.textContent=(words.length? words.join(" ")+" " : ""); var sp=document.createElement("span"); sp.className="ap-accent"; sp.textContent=last; h.appendChild(sp);
+document.title=title+" | Alumni portal mockup";
+$("talk-player").src="https://player.vimeo.com/video/"+id+"?dnt=1&title=0&byline=0&portrait=0";
+$("talk-player").title=title+" with "+host;
+$("talk-crumb").textContent=title;
+if(legacy){ $("talk-crumb-parent").textContent="Legacy collection"; $("talk-crumb-parent").href="legacy.html"; }
+$("talk-topic").textContent=topic;
+$("talk-kind").textContent= when==="Hope Notes" ? "Hope Notes video" : (legacy ? "Alumni talk" : "Alumni group recording");
+$("talk-meta").textContent= (legacy?"Dr. Gregory Jantz":"With "+host)+" · "+(when==="Hope Notes"?"Hope Notes":"recorded "+when);
+$("talk-summary").textContent= legacy ? "A talk from Dr. Jantz, kept in the legacy collection." : "A recording from the monthly alumni group with "+host+". [Summary for "+host+" to check.]";
+$("talk-about-h").textContent= legacy ? "About Dr. Jantz" : "About "+host;
+$("talk-about").textContent=BIO[host]||"";
+var cta=$("talk-cta");
+if(host==="France"||host==="Mike"){ cta.textContent="Join "+host+"'s next live call"; } else if(legacy){ cta.textContent="Open the legacy collection"; cta.href="legacy.html"; } else { cta.textContent="See this month's live calls"; }
+var same=T.filter(function(x){ return x[2]===host && x[0]!==id; });
+var mh=$("more-h"); mh.textContent= legacy ? "More from " : "More talks with "; var s2=document.createElement("span"); s2.className="ap-accent"; s2.textContent= legacy ? "Dr. Jantz" : host; mh.appendChild(s2);
+$("more-count").textContent="All "+(same.length+1)+" talks"; if(legacy) $("more-count").href="legacy.html";
+var g=$("more-grid"); g.innerHTML="";
+same.slice(0,6).forEach(function(x,k){
+  var a=document.createElement("a"); a.className="ap-card ap-card--link"; a.href="?v="+x[0]; a.style.cssText="padding: 0; overflow: hidden;";
+  var im=document.createElement("img"); im.src=P[k%P.length]; im.alt=""; im.loading="lazy"; im.style.cssText="display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;";
+  var d=document.createElement("div"); d.style.cssText="padding: 16px; display: flex; flex-direction: column; gap: 4px;";
+  var sm=document.createElement("span"); sm.className="ap-small"; sm.textContent=x[3];
+  var h3=document.createElement("h3"); h3.className="ap-h4"; h3.style.fontSize="17px"; h3.textContent=x[1];
+  d.appendChild(sm); d.appendChild(h3); a.appendChild(im); a.appendChild(d); g.appendChild(a);
+});
+})();
+</script>
 <footer class="ap-footer">
 <div class="ap-wrap" style="padding: 56px 24px 40px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between;">
 <div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 12px; max-width: 420px;">
