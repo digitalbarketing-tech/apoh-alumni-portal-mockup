@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Start here | Alumni portal mockup</title>
 <meta name="robots" content="noindex, nofollow">
+<link rel="preload" href="css/fonts/MuseoSans_500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="css/fonts/MuseoSansCyrl-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/bundle.css">
 <link rel="stylesheet" href="css/portal.css">
@@ -61,7 +63,7 @@ body{overflow-x:clip}
 <p class="ap-lead" style="max-width: 540px;">The weeks after you leave can feel quieter than you expect. This page shows you around the portal and the people who are still here for you.</p>
 </div>
 <div style="flex: 1 1 520px; max-width: 620px;">
-<div class="ap-ph ap-ph--photo" style="position: relative; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 20px; flex-direction: column; gap: 14px; position: relative; box-shadow: var(--shadow-md);"><img src="img/p/lounge2.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.6;">
+<div class="ap-ph ap-ph--photo" style="position: relative; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 20px; flex-direction: column; gap: 14px; position: relative; box-shadow: var(--shadow-md);"><img fetchpriority="high" decoding="async" src="img/p/lounge2.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.6;">
 <button aria-label="Play the welcome video" style="width: 76px; height: 76px; border-radius: 999px; border: 0; background: #246AB4; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: var(--shadow-lg);"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></button>
 <span style="font-size: 15px; color: #1F2A3D;">A welcome from our team, about 2 minutes</span>
 </div>
@@ -108,7 +110,7 @@ body{overflow-x:clip}
 <section style="padding: 64px 0;">
 <div class="ap-wrap" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: stretch;">
 <div class="ap-card" style="flex: 999 1 560px; min-width: 0; padding: 40px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center;">
-<img src="img/p/booklet.jpg" alt="Hands holding a HOPE workbook" style="width: 180px; max-width: 100%; border-radius: 10px; flex: none; box-shadow: var(--shadow-md); display: block; object-fit: cover; aspect-ratio: 3 / 4; height: auto;">
+<img loading="lazy" decoding="async" src="img/p/booklet.jpg" alt="Hands holding a HOPE workbook" style="width: 180px; max-width: 100%; border-radius: 10px; flex: none; box-shadow: var(--shadow-md); display: block; object-fit: cover; aspect-ratio: 3 / 4; height: auto;">
 <div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 14px;">
 <span class="ap-chip ap-chip--green" style="align-self: flex-start;">From our clinical team</span>
 <h2 class="ap-h3">Your first weeks <span class="ap-accent">at home</span></h2>

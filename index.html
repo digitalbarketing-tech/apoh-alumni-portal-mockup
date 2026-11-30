@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alumni Portal Mockup</title>
 <meta name="robots" content="noindex, nofollow">
+<link rel="preload" href="css/fonts/MuseoSans_500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="css/fonts/MuseoSansCyrl-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/bundle.css">
 <link rel="stylesheet" href="css/portal.css">
@@ -177,7 +179,7 @@ body{overflow-x:clip}
 <section class="ap-section--white" id="community" style="padding: 64px 0;">
 <div class="ap-wrap ap-grid2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px;">
 <div class="ap-card" style="background: #E9F0F9; box-shadow: none; padding: 28px; display: flex; flex-direction: column; gap: 14px; overflow: hidden;">
-<img class="ap-card-photo" src="img/p/lighthouse.jpg" alt="Edmonds waterfront on a clear day">
+<img fetchpriority="high" decoding="async" class="ap-card-photo" src="img/p/lighthouse.jpg" alt="Edmonds waterfront on a clear day">
 <div class="ap-tile" style="background: #fff; color: #246AB4;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg></div>
 <h2 class="ap-h3">Join the alumni <span class="ap-accent">Facebook group</span></h2>
 <p class="ap-p">A private group for alumni, run by our staff. Every new member is approved by an admin, and staff never discuss anyone's care in posts.</p>
@@ -185,7 +187,7 @@ body{overflow-x:clip}
 <a class="ap-link" href="community.html#guidelines" style="font-size: 15px;">Read the group guidelines</a>
 </div>
 <div class="ap-card" style="background: #FAFAF9; box-shadow: none; border: 1px solid #E7E7E5; padding: 28px; display: flex; flex-direction: column; gap: 14px; overflow: hidden;">
-<img class="ap-card-photo" src="img/p/path.jpg" alt="A path along the water">
+<img loading="lazy" decoding="async" class="ap-card-photo" src="img/p/path.jpg" alt="A path along the water">
 <div class="ap-tile ap-tile--green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></div>
 <h2 class="ap-h3">Worried about <span class="ap-accent">someone</span>?</h2>
 <p class="ap-p">If someone you know is going through a hard time, our sharing page has a few ideas for starting that conversation and a card you can pass on.</p>
@@ -197,7 +199,7 @@ body{overflow-x:clip}
 <section style="padding: 64px 0;">
 <div class="ap-wrap">
 <a class="ap-card ap-card--link" href="legacy.html" style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; padding: 32px;">
-<img src="img/p/sunset.jpg" alt="Sunset over Puget Sound" style="width: 200px; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; flex: none; display: block;">
+<img loading="lazy" decoding="async" src="img/p/sunset.jpg" alt="Sunset over Puget Sound" style="width: 200px; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; flex: none; display: block;">
 <div style="flex: 1 1 400px; display: flex; flex-direction: column; gap: 10px;">
 <p class="ap-eyebrow">Legacy collection</p>
 <h2 class="ap-h3">Remembering <span class="ap-accent">Dr. Gregory Jantz</span></h2>

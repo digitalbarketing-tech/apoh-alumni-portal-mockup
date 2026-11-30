@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Live calls and events | Alumni portal mockup</title>
 <meta name="robots" content="noindex, nofollow">
+<link rel="preload" href="css/fonts/MuseoSans_500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="css/fonts/MuseoSansCyrl-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/bundle.css">
 <link rel="stylesheet" href="css/portal.css">
@@ -149,7 +151,7 @@ body{overflow-x:clip}
 <h2 class="ap-h2">Bigger <span class="ap-accent">gatherings</span></h2>
 <div class="ap-grid2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px;">
 <div class="ap-card" style="display: flex; flex-direction: column; gap: 12px; overflow: hidden;">
-<img class="ap-card-photo" src="img/p/living.jpg" alt="A bright sitting room at The Center">
+<img fetchpriority="high" decoding="async" class="ap-card-photo" src="img/p/living.jpg" alt="A bright sitting room at The Center">
 <div class="ap-tile ap-tile--orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg></div>
 <span class="ap-chip ap-chip--gray" style="align-self: flex-start;">Every quarter · Online</span>
 <h3 class="ap-h3" style="font-size: 20px;">Quarterly alumni gathering</h3>
@@ -157,7 +159,7 @@ body{overflow-x:clip}
 <a class="ap-go" href="account.html" style="text-decoration: none;">Email me when dates are set</a>
 </div>
 <div class="ap-card" style="display: flex; flex-direction: column; gap: 12px; overflow: hidden;">
-<img class="ap-card-photo" src="img/p/garden.jpg" alt="Flower beds along the stone wall at The Center">
+<img loading="lazy" decoding="async" class="ap-card-photo" src="img/p/garden.jpg" alt="Flower beds along the stone wall at The Center">
 <div class="ap-tile ap-tile--gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 6.5 7 .9-5.1 4.8 1.3 6.9L12 17.8 5.8 21l1.3-6.9L2 9.4l7-.9z"></path></svg></div>
 <span class="ap-chip ap-chip--gray" style="align-self: flex-start;">In person · Edmonds</span>
 <h3 class="ap-h3" style="font-size: 20px;">Alumni reunion</h3>

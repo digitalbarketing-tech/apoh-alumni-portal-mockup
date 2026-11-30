@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Community | Alumni portal mockup</title>
 <meta name="robots" content="noindex, nofollow">
+<link rel="preload" href="css/fonts/MuseoSans_500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="css/fonts/MuseoSansCyrl-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/bundle.css">
 <link rel="stylesheet" href="css/portal.css">
@@ -60,7 +62,7 @@ body{overflow-x:clip}
 <p class="ap-lead" style="max-width: 600px;">Our private Facebook group is where alumni keep in touch between calls. It's looked after by our staff, and an admin approves every new member.</p>
 <div style="display: flex; gap: 12px; flex-wrap: wrap; padding-top: 4px;"><a class="ap-btn ap-btn--blue" href="#">Request to join the group</a><a class="ap-btn ap-btn--ghost" href="#guidelines">Read the guidelines</a></div>
 </div>
-<div style="flex: 1 1 440px; max-width: 560px;"><img src="img/p/lighthouse.jpg" alt="Edmonds waterfront on a clear day" style="border-radius: 16px; display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"></div>
+<div style="flex: 1 1 440px; max-width: 560px;"><img fetchpriority="high" decoding="async" src="img/p/lighthouse.jpg" alt="Edmonds waterfront on a clear day" style="border-radius: 16px; display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;"></div>
 </div>
 </section>
 <section class="ap-section--white" style="padding: 56px 0;">
@@ -77,7 +79,7 @@ body{overflow-x:clip}
 
 <section style="padding: 56px 0;">
 <div class="ap-wrap ap-grid2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; align-items: center;">
-<img src="img/p/grouproom.jpg" alt="The group room at The Center" style="border-radius: 16px; display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;">
+<img loading="lazy" decoding="async" src="img/p/grouproom.jpg" alt="The group room at The Center" style="border-radius: 16px; display: block; width: 100%; object-fit: cover; aspect-ratio: 3 / 2; height: auto;">
 <div style="display: flex; flex-direction: column; gap: 14px;">
 <span class="ap-chip ap-chip--green" style="align-self: flex-start;">Monthly clinician Q&amp;A</span>
 <h2 class="ap-h2">This month: <span class="ap-accent">rest and sleep</span> <span class="ap-chip" style="background: #FDF1D4; color: #6B4700; font-size: 12px; padding: 2px 10px;">Sample</span></h2>

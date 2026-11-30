@@ -1,19 +1,7 @@
 /* A Place of HOPE Design System — generated from tokens.json */
-@font-face { font-family: 'Museo Sans'; src: url('fonts/MuseoSans_500.otf') format('opentype'); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Museo Sans'; src: url('fonts/MuseoSans_500_Italic.otf') format('opentype'); font-weight: 500; font-style: italic; font-display: swap; }
-@font-face { font-family: 'Museo Sans'; src: url('fonts/MuseoSansCyrl-900.ttf') format('truetype'); font-weight: 900; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Museo Slab'; src: url('fonts/Museo_Slab_100.otf') format('opentype'); font-weight: 100; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Museo Slab'; src: url('fonts/Museo_Slab_100italic.otf') format('opentype'); font-weight: 100; font-style: italic; font-display: swap; }
-@font-face { font-family: 'Museo Slab'; src: url('fonts/Museo_Slab_300.otf') format('opentype'); font-weight: 300; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Museo Slab'; src: url('fonts/Museo_Slab_300italic.otf') format('opentype'); font-weight: 300; font-style: italic; font-display: swap; }
-@font-face { font-family: 'Museo Slab'; src: url('fonts/Museo_Slab_500.otf') format('opentype'); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Museo Slab'; src: url('fonts/Museo_Slab_500italic.otf') format('opentype'); font-weight: 500; font-style: italic; font-display: swap; }
-@font-face { font-family: 'Museo Slab'; src: url('fonts/Museo_Slab_700.otf') format('opentype'); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Museo Slab'; src: url('fonts/Museo_Slab_700italic.otf') format('opentype'); font-weight: 700; font-style: italic; font-display: swap; }
-@font-face { font-family: 'Museo Slab'; src: url('fonts/Museo_Slab_900.otf') format('opentype'); font-weight: 900; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Museo Slab'; src: url('fonts/Museo_Slab_900italic.otf') format('opentype'); font-weight: 900; font-style: italic; font-display: swap; }
-@font-face { font-family: 'Museo Slab'; src: url('fonts/Museo_Slab_1000.otf') format('opentype'); font-weight: 1000; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Museo Slab'; src: url('fonts/Museo_Slab_1000italic.otf') format('opentype'); font-weight: 1000; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Museo Sans'; src: url('fonts/MuseoSans_500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Museo Sans'; src: url('fonts/MuseoSans_500_Italic.woff2') format('woff2'); font-weight: 500; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Museo Sans'; src: url('fonts/MuseoSansCyrl-900.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap; }
 :root, [data-theme="light"] {
   --apoh-blue: #246AB4;
   --apoh-blue-darker: #1F5BA0;
